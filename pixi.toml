@@ -1,0 +1,32 @@
+[workspace]
+name = "ros2-study"
+version = "1.0.0"
+platforms = ["linux-aarch64"]
+channels = ["https://conda.anaconda.org/robostack-jazzy", "https://conda.anaconda.org/conda-forge"]
+
+[dependencies]
+python = "3.14.*"
+ros-jazzy-ros-base = "*"
+ros-jazzy-rmw-fastrtps-cpp = "*"
+ros-jazzy-rosidl-default-generators = "*"
+ros-jazzy-rosidl-default-runtime = "*"
+ros-jazzy-robot-state-publisher = "*"
+ros-jazzy-rosbag2-storage-mcap = "*"
+ros-jazzy-tf2-ros-py = "*"
+colcon-common-extensions = "*"
+cmake = "*"
+make = "*"
+c-compiler = "*"
+cxx-compiler = "*"
+pytest = "*"
+
+[activation.env]
+ROS_DOMAIN_ID = "42"
+ROS_AUTOMATIC_DISCOVERY_RANGE = "LOCALHOST"
+RMW_IMPLEMENTATION = "rmw_fastrtps_cpp"
+
+[tasks]
+build = "bash tools/workspace.bash build"
+demo = "bash tools/workspace.bash demo"
+demo-obstacle = "bash tools/workspace.bash demo obstacle:=true"
+check = "bash tools/workspace.bash check"

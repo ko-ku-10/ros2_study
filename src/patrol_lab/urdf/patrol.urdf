@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<robot name="patrol">
+  <link name="base_link">
+    <visual>
+      <geometry><box size="0.20 0.16 0.08"/></geometry>
+    </visual>
+  </link>
+  <link name="range_link">
+    <visual>
+      <geometry><sphere radius="0.02"/></geometry>
+    </visual>
+  </link>
+  <joint name="range_mount" type="fixed">
+    <parent link="base_link"/>
+    <child link="range_link"/>
+    <origin xyz="0.10 0 0.05" rpy="0 0 0"/>
+  </joint>
+</robot>

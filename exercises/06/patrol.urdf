@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<robot name="my_patrol">
+  <link name="base_link"/>
+  <link name="range_link"/>
+  <joint name="range_mount" type="fixed">
+    <parent link="base_link"/>
+    <child link="range_link"/>
+    <!-- TODO: Move the sensor 10 cm forward and 5 cm up, in meters. -->
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+  </joint>
+</robot>

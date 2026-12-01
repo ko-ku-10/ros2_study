@@ -1,0 +1,8 @@
+# Destination in the odom frame (meters).
+float64 x
+float64 y
+---
+# reached, canceled, obstacle, sensor_timeout, odom_timeout, or goal_timeout.
+string reason
+---
+float64 remaining_distance_m

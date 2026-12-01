@@ -1,0 +1,12 @@
+/patrol/controller:
+  ros__parameters:
+    speed: 0.25
+    turn_speed: 0.8
+    # The default comes from STOP_DISTANCE_M in controller.py.
+    # Uncomment to override it for the configuration exercise:
+    # stop_distance: 0.30
+
+/patrol/route:
+  ros__parameters:
+    # x, y in meters, in the odom frame. The fourth pair is home.
+    waypoints: [2.5, 0.5, 2.5, 2.5, 0.5, 2.5, 0.5, 0.5]
